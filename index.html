@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Click Tracker Pro</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="card">
+      <h1 class="title">Click Tracker Pro</h1>
+
+      <div class="display">
+        <div class="count" id="count">0</div>
+        <div class="status" id="status">Start clicking</div>
+      </div>
+
+      <div class="progress">
+        <div class="progress__bar" id="progress-bar"></div>
+      </div>
+      <div class="progress__meta">
+        <span id="progress-text">0 / 20</span>
+        <span class="hint">Goal: 20</span>
+      </div>
+
+      <div class="buttons">
+        <button class="btn btn--ghost" id="btn-dec" aria-label="decrement">
+          -1
+        </button>
+        <button class="btn btn--danger" id="btn-reset">Reset</button>
+        <button class="btn btn--primary" id="btn-inc" aria-label="increment">
+          +1
+        </button>
+      </div>
+
+      <p class="rules">
+        Rules: You can’t go below 0. UI must update via <code>updateUI()</code>.
+      </p>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
